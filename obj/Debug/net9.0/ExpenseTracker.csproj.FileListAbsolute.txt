@@ -1,0 +1,14 @@
+C:\CSharpProjects\ExpenseTracker\bin\Debug\net9.0\ExpenseTracker.exe
+C:\CSharpProjects\ExpenseTracker\bin\Debug\net9.0\ExpenseTracker.deps.json
+C:\CSharpProjects\ExpenseTracker\bin\Debug\net9.0\ExpenseTracker.runtimeconfig.json
+C:\CSharpProjects\ExpenseTracker\bin\Debug\net9.0\ExpenseTracker.dll
+C:\CSharpProjects\ExpenseTracker\bin\Debug\net9.0\ExpenseTracker.pdb
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.AssemblyInfoInputs.cache
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.AssemblyInfo.cs
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.csproj.CoreCompileInputs.cache
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.dll
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\refint\ExpenseTracker.dll
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.pdb
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ExpenseTracker.genruntimeconfig.cache
+C:\CSharpProjects\ExpenseTracker\obj\Debug\net9.0\ref\ExpenseTracker.dll
